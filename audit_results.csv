@@ -1,0 +1,6 @@
+household_id,date,item_description,reported_category,identified_category,confidence,weight_kg,segregation_status,flags
+H001,2026-12-01,vegetable peels,Wet,Wet/Organic,confident,1.50,Correct,WEIGHT_CONFLICT_SAME_HOUSEHOLD_DATE
+H001,2026-12-01,plastic bottle,Dry,Dry/Recyclable,confident,0.40,Correct,WEIGHT_CONFLICT_SAME_HOUSEHOLD_DATE
+H002,2026-12-01,old newspaper,Dry,Dry/Recyclable,confident,2.00,Correct,None
+H002,2026-12-02,used battery,Hazardous,Hazardous,confident,0.20,Correct,None
+H003,2026-12-02,mobile phone charger,E-Waste,E-Waste,confident,0.50,Correct,None

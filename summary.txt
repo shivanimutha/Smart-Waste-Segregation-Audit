@@ -1,0 +1,12 @@
+SMART WASTE SEGREGATION AUDIT SUMMARY
+-------------------------------------
+Total input entries: 5
+Entries flagged for attention: 2
+Classified waste weight: 4.60 kg
+Recyclable material weight: 2.90 kg
+Overall weighted compliance: 100.00%
+
+Scoring: hazardous-related mistakes have weight 5; other mistakes have weight 1.
+Identical rows are flagged as duplicates and excluded from totals.
+Different weights for the same household and date are flagged as conflicts.
+Ambiguous and unknown classifications require manual review.

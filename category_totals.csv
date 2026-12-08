@@ -1,0 +1,5 @@
+category,number_of_entries,total_weight_kg,recyclable
+Dry/Recyclable,2,2.40,Yes
+E-Waste,1,0.50,Yes
+Hazardous,1,0.20,No
+Wet/Organic,1,1.50,No

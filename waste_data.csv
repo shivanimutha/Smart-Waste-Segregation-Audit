@@ -1,0 +1,6 @@
+household_id,date,item_description,reported_category,weight_kg
+H001,2026-12-01,vegetable peels,Wet,1.5
+H001,2026-12-01,plastic bottle,Dry,0.4
+H002,2026-12-01,old newspaper,Dry,2.0
+H002,2026-12-02,used battery,Hazardous,0.2
+H003,2026-12-02,mobile phone charger,E-Waste,0.5

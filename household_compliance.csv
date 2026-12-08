@@ -1,0 +1,4 @@
+household_id,weighted_evaluated_score,weighted_correct_score,weighted_incorrect_score,manual_review_entries,weighted_compliance_percent
+H001,2,2,0,0,100.00
+H002,6,6,0,0,100.00
+H003,1,1,0,0,100.00

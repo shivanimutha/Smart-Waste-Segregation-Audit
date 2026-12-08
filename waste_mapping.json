@@ -1,0 +1,85 @@
+{
+    "priority": [
+        "Hazardous",
+        "E-Waste",
+        "Wet/Organic",
+        "Dry/Recyclable",
+        "Reject"
+    ],
+    "categories": {
+        "Wet/Organic": {
+            "synonyms": [
+                "wet",
+                "wet waste",
+                "organic",
+                "biodegradable"
+            ],
+            "keywords": [
+                "food waste",
+                "vegetable peel",
+                "fruit peel",
+                "garden waste",
+                "tea leaves"
+            ]
+        },
+        "Dry/Recyclable": {
+            "synonyms": [
+                "dry",
+                "dry waste",
+                "recyclable",
+                "plastic",
+                "paper",
+                "glass",
+                "metal"
+            ],
+            "keywords": [
+                "plastic bottle",
+                "waste paper",
+                "cardboard box",
+                "glass bottle",
+                "metal can",
+                "newspaper"
+            ]
+        },
+        "Hazardous": {
+            "synonyms": [
+                "hazardous",
+                "hazardous waste"
+            ],
+            "keywords": [
+                "used battery",
+                "chemical waste",
+                "medical waste",
+                "pesticide container",
+                "paint waste"
+            ]
+        },
+        "E-Waste": {
+            "synonyms": [
+                "e-waste",
+                "electronic waste"
+            ],
+            "keywords": [
+                "mobile phone",
+                "computer parts",
+                "charging cable",
+                "electronic device",
+                "keyboard"
+            ]
+        },
+        "Reject": {
+            "synonyms": [
+                "reject",
+                "residual",
+                "general"
+            ],
+            "keywords": [
+                "used tissue",
+                "dust",
+                "sanitary waste",
+                "ceramic pieces",
+                "thermocol"
+            ]
+        }
+    }
+}
